@@ -1,0 +1,5 @@
+package com.example.aoc26
+
+val input2_1 = """
+""".trimIndent().split("\n")
+val input2_2 = input2_1//"""""".trimIndent().split("\n")
