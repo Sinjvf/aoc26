@@ -58,6 +58,44 @@ class DaySolution4Part2Test(private val input: String, private val expected: Str
     }
 }
 
-private fun part1Cases() = listOf<Array<String>>()
+private fun part1Cases() = listOf(
+    arrayOf("rgbrgbrgbr", "3"),
+    arrayOf("?rv", "2"),
+    arrayOf("o??v???y", "5"),
+    arrayOf("??bg?v??", "4"),
+    arrayOf("??b?????", "1"),
+    arrayOf("???", "1"),
+    arrayOf(
+        """
+        rgbrgbrgbr
+        ?rv
+        o??v???y
+        ??bg?v??
+        ??b?????
+        ???
+        """.trimIndent(),
+        "16",
+    ),
+)
 
-private fun part2Cases() = listOf<Array<String>>()
+private fun part2Cases() = listOf(
+    arrayOf(
+        """
+        rro??
+        ?g
+        ?g???
+        ??r?????
+        ??g?
+        ??
+        yy?v?o
+        ???v
+        b?g??
+        ?y??v?or
+        ????r?o
+        ??
+        ?????
+        ?r??v?r
+        """.trimIndent(),
+        "16",
+    ),
+)
