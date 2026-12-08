@@ -58,6 +58,25 @@ class DaySolution8Part2Test(private val input: String, private val expected: Str
     }
 }
 
-private fun part1Cases() = listOf<Array<String>>()
+private fun part1Cases() = listOf(
+    arrayOf(
+        """
+        Seed: abcde
+        Password start: 60
+        Password length: 8
+        """.trimIndent(),
+        "dceacbed",
+    ),
+)
 
-private fun part2Cases() = listOf<Array<String>>()
+private fun part2Cases() = listOf(
+    arrayOf(
+        """
+        Seed: abcde
+        Password start: 60
+        Password length: 8
+        """.trimIndent(),
+        "edebcaac",
+    ),
+)
+
