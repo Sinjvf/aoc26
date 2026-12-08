@@ -13,14 +13,14 @@ class DaySolution2Test {
     fun testPart1() {
         input2_1.forEachIndexed { index, line -> solution.part1.handleLine(line, index) }
         solution.part1.finish()
-        assertEquals("", solution.part1.obtainResult())
+        assertEquals("3270", solution.part1.obtainResult())
     }
 
     @Test
     fun testPart2() {
         input2_2.forEachIndexed { index, line -> solution.part2.handleLine(line, index) }
         solution.part2.finish()
-        assertEquals("", solution.part2.obtainResult())
+        assertEquals("5431", solution.part2.obtainResult())
     }
 }
 

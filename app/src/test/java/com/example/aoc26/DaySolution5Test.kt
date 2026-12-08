@@ -13,14 +13,14 @@ class DaySolution5Test {
     fun testPart1() {
         input5_1.forEachIndexed { index, line -> solution.part1.handleLine(line, index) }
         solution.part1.finish()
-        assertEquals("", solution.part1.obtainResult())
+        assertEquals("19411", solution.part1.obtainResult())
     }
 
     @Test
     fun testPart2() {
         input5_2.forEachIndexed { index, line -> solution.part2.handleLine(line, index) }
         solution.part2.finish()
-        assertEquals("", solution.part2.obtainResult())
+        assertEquals("40602650", solution.part2.obtainResult())
     }
 }
 
@@ -58,6 +58,12 @@ class DaySolution5Part2Test(private val input: String, private val expected: Str
     }
 }
 
-private fun part1Cases() = listOf<Array<String>>()
+private fun part1Cases() = listOf(
+    arrayOf(microwaveButtonsExample, "4268"),
+)
 
-private fun part2Cases() = listOf<Array<String>>()
+private fun part2Cases() = listOf(
+    arrayOf(microwaveButtonsExample, "35332647"),
+)
+
+private const val microwaveButtonsExample = "[9] [*9] [/2] [1->9] [oct] [bksp]"

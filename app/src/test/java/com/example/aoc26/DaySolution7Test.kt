@@ -58,6 +58,20 @@ class DaySolution7Part2Test(private val input: String, private val expected: Str
     }
 }
 
-private fun part1Cases() = listOf<Array<String>>()
+private fun part1Cases() = listOf(
+    arrayOf(
+        """
+        A is at 10606,13707
+        B is +17,-161 from A
+        C is -91,+60 from D
+        E is at 10379,13888
+        G is +0,-0 from H
+        SHOVEL is between F and C
+        F is at 9960,13817
+        D is between E and B
+        """.trimIndent(),
+        "10185,13797",
+    ),
+)
 
-private fun part2Cases() = listOf<Array<String>>()
+private fun part2Cases() = part1Cases()

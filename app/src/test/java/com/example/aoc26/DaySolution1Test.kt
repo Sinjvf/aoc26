@@ -18,7 +18,7 @@ class DaySolution1Test {
     fun testPart1() {
         input1_1.forEachIndexed { index, line -> solution.part1.handleLine(line, index) }
         solution.part1.finish()
-        assertEquals("", solution.part1.obtainResult())
+        assertEquals("11420235", solution.part1.obtainResult())
     }
 
     @Test
@@ -32,7 +32,7 @@ class DaySolution1Test {
     fun testPart2() {
         input1_2.forEachIndexed { index, line -> solution.part2.handleLine(line, index) }
         solution.part2.finish()
-        assertEquals("", solution.part2.obtainResult())
+        assertEquals("54025476", solution.part2.obtainResult())
     }
 
     private val test_input1_1 = """57
